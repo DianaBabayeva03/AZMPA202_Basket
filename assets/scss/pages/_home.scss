@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 15px;
+    padding: 30px;
+    .productCard{
+        width: 23%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+        border-radius: 10px;
+        border: 1px solid  black;
+        gap: 10px;
+        img{
+            width: 100%;
+        }
+        button{
+            background-color: purple;
+            color: white;
+            font-weight: 600;
+            font-size: 16px;
+            border: 2px solid purple;
+            padding: 5px 15px;
+            border-radius: 10px;
+            transition: 1s ease;
+            &:hover{
+                cursor: pointer;
+                background-color: transparent;
+                color: purple;
+            }
+        }
+    }
+}
+
+@media screen and (min-width: 300px) and (max-width: 576px) {
+    .container{
+        .productCard{
+            width: 80%;
+        }
+    }
+}
